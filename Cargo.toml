@@ -9,8 +9,10 @@ cuda = ["gpui-video/cuda"]
 
 [dependencies]
 gpui = { git = "https://github.com/zortax/zed.git", branch = "feature/wgpu-surface-element" }
-gpui_platform = { git = "https://github.com/zortax/zed.git", branch = "feature/wgpu-surface-element", features = ["wayland"] }
-gpui-video = { path = "../gpui-video" }
+gpui_platform = { git = "https://github.com/zortax/zed.git", branch = "feature/wgpu-surface-element", features = [
+  "wayland",
+] }
+gpui-video = { git = "https://github.com/zortax/gpui-video.git" }
 gpui-component = { git = "https://github.com/longbridge/gpui-component" }
 gpui-component-macros = { git = "https://github.com/longbridge/gpui-component", package = "gpui-component-macros" }
 rust-embed = "8"

@@ -2427,6 +2427,7 @@ dependencies = [
 [[package]]
 name = "gpui-video"
 version = "0.1.0"
+source = "git+https://github.com/zortax/gpui-video.git#74d37459183d9817cd3197d158a76cb0a9d29bd4"
 dependencies = [
  "ash",
  "bytemuck",
